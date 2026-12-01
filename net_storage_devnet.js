@@ -1,1 +1,1 @@
-window.__NS=window.__NS||{};window.__NS["devnet"]={"committed":25451650286080,"used":30726049031,"nodes":106,"active":106,"src":"gossip","updated":1796130006454};
+window.__NS=window.__NS||{};window.__NS["devnet"]={"committed":25451650286080,"used":30725001667,"nodes":106,"active":106,"src":"gossip","updated":1796130905470};
