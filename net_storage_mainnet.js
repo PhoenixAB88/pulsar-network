@@ -1,1 +1,1 @@
-window.__NS=window.__NS||{};window.__NS["mainnet"]={"committed":15868345034240,"used":22806809,"nodes":40,"active":36,"src":"gossip","updated":1797644224799};
+window.__NS=window.__NS||{};window.__NS["mainnet"]={"committed":47347730331136,"used":22790388,"nodes":44,"active":36,"src":"gossip","updated":1797645125155};
